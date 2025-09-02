@@ -1,1 +1,1 @@
-Welcome to the josephsuarezhuaira wiki!
+Welcome to the josephsuarezhuaira wiki2!
